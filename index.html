@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="alpha.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Alpha Weather</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main id="content-area">
+      <div class="app-wrapper">
+        <section class="hero-card" id="main-weather-display">
+          <div class="weather-info" id="weather-status-box">
+            <div class="status-badge">Live Network</div>
+            <h2 id="display-city">Select a City</h2>
+            <p id="display-country" class="sub-text">
+              WeatherOS Global Tracking
+            </p>
+
+            <div class="main-temp-wrapper">
+              <h1 id="display-temp">--°C</h1>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="condition-wrapper">
+              <div id="display-icon-container" class="main-icon-bx">
+                <i class="bx bx-map-pin"></i>
+              </div>
+              <span id="display-condition">Enter a location to start</span>
+            </div>
+          </div>
+
+          <div class="extra-details">
+            <div class="detail-item">
+              <span class="label">Local Time</span>
+              <p id="display-time">--:--</p>
+            </div>
+            <div class="detail-item">
+              <span class="label">Cloudiness</span>
+              <p id="display-cloud">--%</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="section-header">
+          <h3 class="section-title">Global Overview</h3>
+          <div class="line"></div>
+        </div>
+
+        <section class="suggestions-grid" id="suggestions-container"></section>
+      </div>
+    </main>
+
+    <header id="control-panel">
+      <div class="logo">Alpha<span> Weather</span></div>
+
+      <div class="search-container">
+        <label for="city-input">Location Search</label>
+        <div class="input-with-icon">
+          <i class="bx bx-search"></i>
+          <input
+            type="text"
+            id="city-input"
+            placeholder="e.g. Tokyo, Paris..."
+          />
+        </div>
+        <button onclick="updateWeather()">Update View</button>
+      </div>
+
+      <footer class="side-footer">
+        <p>&copy; 2026 Alpha Weather</p>
+        <p>Powered by Alfa Njr</p>
+      </footer>
+    </header>
+
+    <script src="script.js"></script>
+  </body>
+</html>
